@@ -1,0 +1,144 @@
+.services {
+    width: 100%;
+    padding: 40px 8%;
+    background: linear-gradient(135deg, #fde8e2, #f3d1d1, #fcddc3);
+    /* background: #fafafa; */
+}
+
+/* Hero */
+
+.services-hero {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.services-hero h1 {
+    font-size: 48px;
+    color: #222;
+    margin-bottom: 15px;
+}
+
+.services-hero p {
+    max-width: 700px;
+    margin: auto;
+    font-size: 18px;
+    color: #666;
+    line-height: 1.7;
+}
+
+/* Service Cards */
+
+.services-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-bottom: 80px;
+}
+
+.service-card {
+    background: #fff;
+    padding: 35px 25px;
+    text-align: center;
+    border-radius: 15px;
+    transition: 0.3s;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.service-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+}
+
+.service-card .icon {
+    font-size: 60px;
+    margin-bottom: 20px;
+}
+
+.service-card h2 {
+    color: tomato;
+    margin-bottom: 15px;
+}
+
+.service-card p {
+    color: #666;
+    line-height: 1.7;
+}
+
+/* How It Works */
+
+.how-it-works {
+    text-align: center;
+}
+
+.how-it-works h2 {
+    font-size: 38px;
+    color: #222;
+    margin-bottom: 40px;
+}
+
+.steps {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.step {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    transition: .3s;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, .08);
+}
+
+.step:hover {
+    transform: translateY(-8px);
+}
+
+.step span {
+    font-size: 50px;
+}
+
+.step h3 {
+    color: tomato;
+    margin: 20px 0 10px;
+}
+
+.step p {
+    color: #666;
+    line-height: 1.6;
+}
+
+/* Responsive */
+
+@media(max-width:992px) {
+
+    .services-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .steps {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media(max-width:600px) {
+
+    .services {
+        padding: 30px 5%;
+    }
+
+    .services-hero h1 {
+        font-size: 34px;
+    }
+
+    .services-container {
+        grid-template-columns: 1fr;
+    }
+
+    .service-card,
+    .step {
+        padding: 25px;
+    }
+
+}

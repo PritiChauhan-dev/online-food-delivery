@@ -1,0 +1,242 @@
+.navbar {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: #fff;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, .08);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar-logo {
+    font-size: 28px;
+    font-weight: 700;
+    color: tomato;
+    text-decoration: none;
+}
+
+.navbar-menu {
+    display: flex;
+    gap: 35px;
+    list-style: none;
+}
+
+.navbar-menu li a {
+    color: #444;
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: 500;
+    transition: .3s;
+}
+
+.navbar-menu li a:hover {
+    color: tomato;
+}
+
+.navbar-right {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.cart-link {
+    position: relative;
+    text-decoration: none;
+    font-size: 28px;
+    color: #333;
+}
+
+.cart-count {
+    position: absolute;
+    top: -8px;
+    right: -10px;
+    width: 20px;
+    height: 20px;
+    background: tomato;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.register-btn,
+.login-btn,
+.logout-btn {
+    padding: 10px 18px;
+    border: none;
+    border-radius: 30px;
+    color: white;
+    cursor: pointer;
+    font-size: 15px;
+    transition: .3s;
+}
+
+.register-btn {
+    background: #28a745;
+}
+
+.login-btn {
+    background: tomato;
+}
+
+.logout-btn {
+    background: #dc3545;
+}
+
+.register-btn:hover,
+.login-btn:hover,
+.logout-btn:hover {
+    opacity: .9;
+    transform: translateY(-2px);
+}
+
+.register-btn,
+.login-btn,
+.logout-btn {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 15px;
+    color: white;
+    transition: 0.3s;
+}
+
+.register-btn {
+    background: #28a745;
+}
+
+.login-btn {
+    background: tomato;
+}
+
+.logout-btn {
+    background: #dc3545;
+}
+
+.register-btn:hover,
+.login-btn:hover,
+.logout-btn:hover {
+    opacity: 0.9;
+}
+
+.orders-link {
+    text-decoration: none;
+    color: #333;
+    font-weight: 600;
+    margin: 0 10px;
+    transition: 0.3s;
+}
+
+.orders-link:hover {
+    color: tomato;
+}
+
+.register-btn,
+.login-btn,
+.logout-btn {
+    padding: 10px 18px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    color: white;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.register-btn {
+    background: #28a745;
+}
+
+.login-btn {
+    background: tomato;
+}
+
+.logout-btn {
+    background: #dc3545;
+}
+
+.register-btn:hover,
+.login-btn:hover,
+.logout-btn:hover {
+    opacity: 0.9;
+}
+
+.cart-link {
+    position: relative;
+    text-decoration: none;
+    color: #333;
+    font-weight: 600;
+}
+
+.cart-count {
+    position: absolute;
+    top: -8px;
+    right: -12px;
+    background: tomato;
+    color: white;
+    border-radius: 50%;
+    width: 18px;
+    height: 18px;
+    font-size: 11px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* ================= Wishlist ================= */
+
+.wishlist-link {
+    position: relative;
+    text-decoration: none;
+    color: #333;
+    font-weight: 600;
+    margin-right: 20px;
+}
+
+.wishlist-count {
+    position: absolute;
+    top: -10px;
+    right: -14px;
+
+    width: 20px;
+    height: 20px;
+
+    border-radius: 50%;
+
+    background: tomato;
+    color: #fff;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.theme-btn {
+
+    width: 45px;
+    height: 45px;
+    border: none;
+    border-radius: 50%;
+    background: tomato;
+    color: white;
+    cursor: pointer;
+    font-size: 18px;
+    transition: .3s;
+
+}
+
+.theme-btn:hover {
+
+    transform: rotate(180deg);
+
+}

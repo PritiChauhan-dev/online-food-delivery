@@ -1,0 +1,81 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #f8f8f8;
+  color: #333;
+}
+
+body {
+
+  transition: .4s;
+
+}
+
+body.dark {
+
+  background: #111827;
+  color: white;
+
+}
+
+body.dark .navbar {
+
+  background: #1f2937;
+
+}
+
+body.dark .footer {
+
+  background: #000;
+
+}
+
+body.dark .card,
+body.dark .feature,
+body.dark .offer-card,
+body.dark .testimonial-card,
+body.dark .profile-card {
+
+  background: #1f2937;
+  color: white;
+
+}
+
+body.dark input,
+body.dark textarea {
+
+  background: #374151;
+  color: white;
+  border: 1px solid #555;
+
+}
+
+body.dark a {
+
+  color: white;
+
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+.app {
+  min-height: 100vh;
+}
+
+.main-content {
+  width: 90%;
+  max-width: 1280px;
+  margin: 30px auto;
+}

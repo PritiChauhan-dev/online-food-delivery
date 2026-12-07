@@ -1,0 +1,129 @@
+.coupon {
+    width: 100%;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.coupon h2 {
+    color: #333;
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.coupon-form {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 18px;
+    background: #fff;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, .08);
+}
+
+.coupon-form input,
+.coupon-form select {
+    padding: 14px 16px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    outline: none;
+    font-size: 15px;
+    transition: .3s;
+}
+
+.coupon-form input:focus,
+.coupon-form select:focus {
+    border-color: tomato;
+    box-shadow: 0 0 8px rgba(255, 99, 71, .25);
+}
+
+.coupon-form button {
+    grid-column: 1/-1;
+    padding: 14px;
+    background: tomato;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 17px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.coupon-form button:hover {
+    background: #e5533d;
+}
+
+.coupon-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.coupon-card {
+    background: white;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, .08);
+    transition: .3s;
+}
+
+.coupon-card:hover {
+    transform: translateY(-5px);
+}
+
+.coupon-card h3 {
+    color: tomato;
+    margin-bottom: 15px;
+    font-size: 24px;
+}
+
+.coupon-card p {
+    margin: 8px 0;
+    color: #555;
+}
+
+.coupon-card button {
+    margin-top: 12px;
+    margin-right: 10px;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    color: white;
+    font-weight: 600;
+    transition: .3s;
+}
+
+.coupon-card button:first-of-type {
+    background: #2196f3;
+}
+
+.coupon-card button:first-of-type:hover {
+    background: #1976d2;
+}
+
+.coupon-card button:last-of-type {
+    background: #f44336;
+}
+
+.coupon-card button:last-of-type:hover {
+    background: #d32f2f;
+}
+
+@media (max-width: 768px) {
+
+    .coupon {
+        padding: 20px;
+    }
+
+    .coupon h2 {
+        font-size: 24px;
+    }
+
+    .coupon-form {
+        grid-template-columns: 1fr;
+    }
+
+}

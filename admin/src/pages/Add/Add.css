@@ -1,0 +1,146 @@
+.add {
+    width: 100%;
+    max-width: 850px;
+    margin: 30px auto;
+    padding: 35px;
+    background: #fff;
+    
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, .08);
+}
+
+.add h2 {
+    font-size: 30px;
+    margin-bottom: 25px;
+    color: #333;
+    text-align: center;
+}
+
+.add form {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.flex-col {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.flex-col p {
+    font-weight: 600;
+    color: #555;
+    margin: 0;
+}
+
+/* Image Preview */
+
+.preview-image {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 15px;
+    border: 3px solid tomato;
+    margin-bottom: 10px;
+    box-shadow: 0 8px 20px rgba(255, 99, 71, .25);
+}
+
+/* Inputs */
+
+.add input,
+.add textarea,
+.add select {
+    width: 100%;
+    padding: 14px 16px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    font-size: 15px;
+    outline: none;
+    transition: .3s;
+    background: #fff;
+}
+
+.add input:focus,
+.add textarea:focus,
+.add select:focus {
+    border-color: tomato;
+    box-shadow: 0 0 10px rgba(255, 99, 71, .2);
+}
+
+.add textarea {
+    resize: vertical;
+    min-height: 140px;
+}
+
+/* File Upload */
+
+.add input[type="file"] {
+    border: 2px dashed #ffb2a6;
+    padding: 18px;
+    border-radius: 12px;
+    background: #fff7f5;
+    cursor: pointer;
+}
+
+.add input[type="file"]:hover {
+    background: #ffeeea;
+}
+
+/* Category + Price */
+
+.add-category-price {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+/* Button */
+
+.add-btn {
+    width: 220px;
+    height: 52px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #ff6347, #ff7b54);
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: .3s;
+    box-shadow: 0 10px 20px rgba(255, 99, 71, .3);
+}
+
+.add-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 15px 25px rgba(255, 99, 71, .4);
+}
+
+.add-btn:active {
+    transform: scale(.98);
+}
+
+/* Responsive */
+
+@media(max-width:768px) {
+
+    .add {
+        width: 95%;
+        padding: 20px;
+    }
+
+    .add-category-price {
+        grid-template-columns: 1fr;
+    }
+
+    .preview-image {
+        width: 150px;
+        height: 150px;
+    }
+
+    .add-btn {
+        width: 100%;
+    }
+
+}

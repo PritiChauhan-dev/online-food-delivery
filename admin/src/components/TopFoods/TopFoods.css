@@ -1,0 +1,45 @@
+.top-foods {
+
+    background: white;
+
+    padding: 25px;
+
+    border-radius: 18px;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, .08);
+
+}
+
+.top-foods h3 {
+
+    margin-bottom: 20px;
+
+}
+
+.food-item {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    padding: 12px 0;
+
+    border-bottom: 1px solid #eee;
+
+    font-size: 16px;
+
+}
+
+.food-item:last-child {
+
+    border: none;
+
+}
+
+.food-item span:last-child {
+
+    color: tomato;
+
+    font-weight: 600;
+
+}

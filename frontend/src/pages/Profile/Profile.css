@@ -1,0 +1,207 @@
+.profile {
+    min-height: 100vh;
+    padding: 70px 8%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #fff6f3, #ffffff, #fff8f5);
+    position: relative;
+    overflow: hidden;
+}
+
+/* Background Glow */
+
+.profile::before {
+    content: "";
+    position: absolute;
+    width: 450px;
+    height: 450px;
+    background: rgba(255, 99, 71, 0.18);
+    border-radius: 50%;
+    top: -150px;
+    left: -150px;
+    filter: blur(100px);
+    animation: float1 10s infinite alternate;
+}
+
+.profile::after {
+    content: "";
+    position: absolute;
+    width: 420px;
+    height: 420px;
+    background: rgba(255, 193, 7, 0.18);
+    border-radius: 50%;
+    bottom: -150px;
+    right: -150px;
+    filter: blur(100px);
+    animation: float2 10s infinite alternate;
+}
+
+@keyframes float1 {
+    from {
+        transform: translate(0, 0);
+    }
+
+    to {
+        transform: translate(100px, 70px);
+    }
+}
+
+@keyframes float2 {
+    from {
+        transform: translate(0, 0);
+    }
+
+    to {
+        transform: translate(-100px, -70px);
+    }
+}
+
+/* Card */
+
+.profile-card {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 700px;
+    padding: 40px;
+    border-radius: 25px;
+    background: rgba(255, 255, 255, 0.75);
+    backdrop-filter: blur(18px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, .12);
+    border: 1px solid rgba(255, 255, 255, .6);
+    transition: .4s;
+}
+
+.profile-card:hover {
+    transform: translateY(-8px);
+}
+
+/* Image */
+
+.profile-image {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.profile-image img {
+    width: 170px;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 6px solid tomato;
+    box-shadow: 0 0 30px rgba(255, 99, 71, .35);
+    transition: .4s;
+}
+
+.profile-image img:hover {
+    transform: scale(1.06);
+}
+
+.profile-card h1 {
+    text-align: center;
+    color: tomato;
+    font-size: 36px;
+    margin-bottom: 30px;
+}
+
+/* Form */
+
+.profile-form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.profile-form input,
+.profile-form textarea {
+    width: 100%;
+    padding: 16px 18px;
+    border-radius: 12px;
+    border: 1px solid #ddd;
+    background: white;
+    font-size: 16px;
+    transition: .3s;
+}
+
+.profile-form input:focus,
+.profile-form textarea:focus {
+    outline: none;
+    border-color: tomato;
+    box-shadow: 0 0 15px rgba(255, 99, 71, .2);
+}
+
+.profile-form textarea {
+    resize: none;
+    height: 120px;
+}
+
+.profile-form input[type="file"] {
+    border: none;
+    background: transparent;
+    padding: 0;
+}
+
+/* Two Columns */
+
+.row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+}
+
+/* Button */
+
+.profile-form button {
+    margin-top: 10px;
+    padding: 15px;
+    border: none;
+    border-radius: 40px;
+    background: linear-gradient(90deg, tomato, #ff9800);
+    color: white;
+    font-size: 17px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.profile-form button:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 25px rgba(255, 99, 71, .35);
+}
+
+/* Disabled Email */
+
+.profile-form input:disabled {
+    background: #f4f4f4;
+    color: #777;
+    cursor: not-allowed;
+}
+
+/* Responsive */
+
+@media (max-width:768px) {
+
+    .profile {
+        padding: 40px 5%;
+    }
+
+    .profile-card {
+        padding: 25px;
+    }
+
+    .profile-card h1 {
+        font-size: 30px;
+    }
+
+    .profile-image img {
+        width: 130px;
+        height: 130px;
+    }
+
+    .row {
+        grid-template-columns: 1fr;
+    }
+
+}

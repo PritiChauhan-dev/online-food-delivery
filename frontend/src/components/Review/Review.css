@@ -1,0 +1,118 @@
+.review {
+    width: 90%;
+    max-width: 1100px;
+    margin: 60px auto;
+    background: linear-gradient(rgb(255, 220, 220), rgb(252, 239, 217), rgb(252, 252, 214));
+
+}
+
+.review h2 {
+    margin-bottom: 30px;
+    color: #222;
+    font-size: 32px;
+}
+
+.review-form {
+    background: #fff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, .08);
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    background: linear-gradient(rgb(255, 220, 220), rgb(252, 239, 217), rgb(252, 252, 214));
+
+    margin-bottom: 40px;
+}
+
+.review-form select,
+.review-form textarea {
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    font-size: 16px;
+    outline: none;
+}
+
+.review-form textarea {
+    resize: none;
+}
+
+.review-form button {
+    width: 220px;
+    padding: 14px;
+    border: none;
+    border-radius: 10px;
+    background: tomato;
+    color: white;
+    font-size: 17px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.review-form button:hover {
+    background: #e44d2d;
+}
+
+.review-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 25px;
+}
+
+.review-card {
+    background: white;
+    border-radius: 15px;
+    padding: 22px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, .08);
+    transition: .3s;
+}
+
+.review-card:hover {
+    transform: translateY(-5px);
+}
+
+.review-card h4 {
+    color: #222;
+    margin-bottom: 10px;
+}
+
+.review-card p:nth-child(2) {
+    color: gold;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.review-card p:nth-child(3) {
+    color: #666;
+    line-height: 1.6;
+}
+
+.review-card small {
+    display: block;
+    margin-top: 15px;
+    color: #999;
+}
+
+.no-review {
+    text-align: center;
+    color: #888;
+    font-size: 18px;
+    padding: 40px;
+}
+
+@media (max-width:768px) {
+
+    .review h2 {
+        font-size: 26px;
+    }
+
+    .review-form {
+        padding: 20px;
+    }
+
+    .review-form button {
+        width: 100%;
+    }
+
+}
